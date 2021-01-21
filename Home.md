@@ -41,6 +41,19 @@
 
 
 ## **1.3 Identify client's objectives**
+### Step 1: Prepare a list of design objectives
+
+
+
+| SI No.|                    Objectives                      |
+|-------|----------------------------------------------------|
+|  01   | Machine should be automatic                        |
+|  02   | Machine should be portable                         |
+|  03   |Machine should hold 6 balls                         |
+|  04   |Machine should detect or beep after balls are empty |
+|  05   |Machine should be user friendly and easy to handle  |
+
+
 
 
 
