@@ -22,13 +22,13 @@
 |6. What should be min or max speed of ball |Min 70kmph and Max 140kmph                                                                   | Constraint |
 |7.Maximum distance it can travel           |It should be within pitch limit                                                              |Constraint  |
 |8. What other features are expected        |Different types of balls it should launch ,it should detect or beep after all balls are used | Function   |
+|9.                                         |                                                                                             |            |
+   
 
 
 
 
-
-
-## Obtain the information through basic survey and customer interaction and arrive at requirements 
+## 1.2 Obtain the information through basic survey and customer interaction and arrive at requirements 
 
 | **Observation and from Lit.Survey**        |           **Requirements**                  |
 |--------------------------------------------|-------------------------------------------- |
@@ -36,6 +36,14 @@
 |2. Cost                                     | Machine should be built within low budget   |
 |3.Number of balls to be launched per minute | It should launch 6 balls per minute         |
 |4.Speed of ball to be launched              | It should travel with speed of 70kmph       |
+|5.                                          |                                             |
+
+
+
+## **1.3 Identify client's objectives**
+
+
+
 
 
 
