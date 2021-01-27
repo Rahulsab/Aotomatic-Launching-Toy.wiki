@@ -78,7 +78,7 @@
 |Design automatic ball launching machine which is portable , user friendly and beep after all baal are empty in machine. It should be able to launch atleast 6 balls per minute . machine should not exceed size 8.7x12x14.25 inches. The ball launched should travel with minimum speed of 70kmph
 
 
-## _**1.5 Establish Funcions**_
+## _**1.5 Establish Functions**_
 
 | SI No.|                    Functions                                        |
 |-------|----------------------------------------------------                 |
